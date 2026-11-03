@@ -6,6 +6,11 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=70A5FD&center=true&vCenter=true&width=560&lines=Building+AI+agents+with+LLMs;Discord+bots+for+AI+chat+and+music;Quant+trading+and+market+data+tools;Python+%C2%B7+TypeScript+%C2%B7+Java" alt="Typing intro" />
 </p>
 
+<!-- นับทุกครั้งที่หน้าโปรไฟล์โหลด (รวมที่เปิดเอง) ไม่ใช่จำนวนคนไม่ซ้ำ -->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=ashrofvitheekul&label=Profile%20views&color=70a5fd&style=for-the-badge" alt="Profile views" />
+</p>
+
 ### 👋 About me
 
 - 🎓 Computer Science student at **Thammasat University**
